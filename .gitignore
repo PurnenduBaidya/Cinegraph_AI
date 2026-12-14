@@ -1,92 +1,91 @@
 
 # =================================
-# Python cache files
-# =================================
-__pycache__/
-*.py[cod]
-*$py.class
-
-# =================================
-# Virtual environments
-# =================================
-.venv/
-venv/
-env/
-
-# =================================
-# Environment variables and secrets
+# Environment Variables / Secrets
 # =================================
 .env
 .env.*
 !.env.example
+!.env.example.*
 
 # =================================
-# IDE
+# Node.js (Backend + Frontend)
 # =================================
-.idea/
-*.iml
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Backend build files
+Backend/dist/
+Backend/build/
+
+# Frontend development cache
+Frontend/.vite/
+
+# Test coverage
+coverage/
+
+# Python environments
+.python-version
+
+# Frontend build files
+Frontend/dist/
+Frontend/build/
 
 # =================================
-# Jupyter Notebook
+# Python (AI Service)
 # =================================
-.ipynb_checkpoints/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
 
-# =================================
-# Dataset files
-# =================================
-data/raw/
-data/processed/imdb/
-data/processed/india/
-
-# =================================
-# Machine Learning / AI artifacts
-# =================================
-chroma_database/
-vector_store/
-embeddings/
-*.pkl
-*.pickle
-*.joblib
-*.pt
-*.pth
-*.onnx
-
-# =================================
-# Logs
-# =================================
-*.log
-logs/
-
-# =================================
-# Database files
-# =================================
-*.db
-*.sqlite
-*.sqlite3
-
-# =================================
-# Testing
-# =================================
+# Python testing and cache
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 
 # =================================
-# Build files
+# AI / Machine Learning
 # =================================
-build/
-dist/
-*.egg-info/
+chroma_database/
+chroma_db/
+.cache/
+huggingface/
+sentence_transformers/
+
+# Generated databases
+*.sqlite
+*.sqlite3
+*.db
 
 # =================================
-# Operating system
+# Logs
+# =================================
+logs/
+*.log
+
+# =================================
+# IDE / Editor
+# =================================
+.vscode/
+.idea/
+
+# =================================
+# Operating System
 # =================================
 .DS_Store
 Thumbs.db
 desktop.ini
 
 # =================================
-# Temporary files
+# Build / Temporary Files
 # =================================
 tmp/
 temp/
+*.tmp
+*.bak
