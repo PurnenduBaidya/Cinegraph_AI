@@ -150,7 +150,7 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    placeholder="John Doe"
+                    placeholder="Purnendu Baidya"
                     required
                     className="w-full pl-10 pr-4 py-2.5 bg-white/5 border border-white/10 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500/50"
                   />
@@ -166,7 +166,7 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="alex@cinegraph.ai"
+                  placeholder="purnendu@cinegraph.ai"
                   required
                   className="w-full pl-10 pr-4 py-2.5 bg-white/5 border border-white/10 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500/50"
                 />
